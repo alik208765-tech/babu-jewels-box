@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babu Jewels Boxes</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f2;
+            color: #3a2c2c;
+        }
+        header {
+            background-color: #d4a373;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        nav {
+            background-color: #f7e1c2;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #704214;
+        }
+        section {
+            padding: 40px;
+        }
+        h2 {
+            color: #704214;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #d4a373;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>Babu Jewels Boxes</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Babu Jewels Boxes</h2>
+    <p>Your trusted place for beautiful, premium-quality jewellery boxes crafted with elegance and care.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Babu Jewels Boxes specializes in handcrafted and premium jewellery storage boxes. We focus on quality, durability, and beautiful designs that enhance the beauty of your jewellery collection.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Custom Jewellery Box Designs</li>
+        <li>Wholesale Jewellery Box Supply</li>
+        <li>Premium Packaging Solutions</li>
+        <li>Gift Box Customization</li>
+    </ul>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product 1">
+            <h3>Classic Velvet Box</h3>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product 2">
+            <h3>Premium Wooden Box</h3>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/200" alt="Product 3">
+            <h3>Golden Gift Box</h3>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery</h2>
+    <p>Photos of our jewellery boxes will be displayed here.</p>
+</section>
+
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+    <p>⭐⭐⭐⭐⭐ "Excellent quality jewellery boxes!"</p>
+    <p>⭐⭐⭐⭐⭐ "Perfect for gifting and storage."</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+    <p><strong>Email:</strong> contact@babujewels.com</p>
+    <p><strong>Address:</strong> Chennai, India</p>
+</section>
+
+<footer>
+    © 2025 Babu Jewels Boxes. All Rights Reserved.
+</footer>
+
+</body>
+</html>
